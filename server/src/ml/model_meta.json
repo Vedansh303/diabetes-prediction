@@ -1,0 +1,12 @@
+{
+  "model_type": "LogisticRegression",
+  "features": [
+    "Glucose",
+    "BMI",
+    "Age",
+    "BloodPressure",
+    "SleepingSchedule"
+  ],
+  "accuracy": 0.855,
+  "dataset_size": 1000
+}
